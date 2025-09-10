@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Learning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Prompt Example</h2>
+    <p id="para"></p>
+    <button onclick="usePrompt()">Add Name</button>
+    <br>
+     
+  <script>
+    document.write("Hello world! This is my first javascript Example")
+    document.write("<h1>This is heading</h1>");
+    document.write("<h2>This is heading 2</h2>");
+    document.write("<hr/>")
+    Document.write("<ol>")
+    document.write("<b><li>India</li><li>USA</li><li>UK</li></b>")
+    document.write("</ol>")
+
+    document.write("<table > <tr> <th>Name</th> <th>Courses</th><th>Branch</th></tr><tr><td>Saurabh Singh</td><td>Btech</td><td>CSE</td></tr></table>")
+
+    function usePrompt(){
+        var a = prompt("What is your Name:")
+        document.getElementById("Para").innerHTML = 'Name:${a}';
+    }
+  </script>
+  <h1>Calculator</h1>
+  <div>
+    <button onclick="add()">Addition</button>
+    <button onclick="sub()">Substraction</button>
+    <button onclick="mul()">Multiplication</button>
+    <button onclick="div()">Division</button>
+  </div>
+
+  <script>
+    num1=prompt("Enter number1 : ")
+    num2=prompt("Enter number2 : ")
+    function add(){
+      let sum = num1+num2;
+      document.getElementById("result").innerHTML= 'Result is : ${sum}' ;
+    }
+
+    function sub(){
+     let diff = num1-num2;
+      document.getElementById("result").innerHTML= 'Result is : ${diff}' ;
+    }
+
+    function mul(){
+     let product = num1*num2;
+      document.getElementById("result").innerHTML= 'Result is : ${product}' ;
+    }
+
+    function div(){
+     let d = num1/num2;
+       document.getElementById("result").innerHTML= 'Result is : ${d}' ;
+    }
+
+  </script>
+</body>
+</html>
